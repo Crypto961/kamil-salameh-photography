@@ -214,3 +214,10 @@ Merge the pull request into `main`. GitHub Pages rebuilds automatically, usually
 - **Image metadata:** XMP Usage Terms state open access. PLUS Data Mining changed from "prohibited for generative AI training" to `DMI-ALLOWED`. All 53 tagged files re-checked: pixels identical (54/54), colour boxes intact, fingerprints updated.
 - **Owner correction ported:** the owner edited the generated `about.html` to say the Faqra photograph is framed by **cedar** trees, not pine. This was moved into `_src/photos.json`, so it now appears in every page, the image metadata and `llms.txt` (a direct edit to a generated file would have been overwritten by the next build).
 - **Checks:** validate.py all passed; axe clean on all 8 page types at desktop and mobile; forms unaffected.
+
+## 17. Professional rights wording and crawler rendering (2 December 2026)
+
+- Visible text no longer mentions AI: the footer, portfolio rights line, About FAQ (text and JSON-LD), photo-page credit row and Terms §1 use neutral wording ("Search, previews and sharing", anchor `#image-use`; the old `#search-and-ai` anchor is kept as an empty span so existing image metadata links still resolve).
+- The open-access permissions remain machine-readable only: `robots.txt` (all bots, named AI crawlers, no Disallow), `llms.txt`, and IPTC UsageTerms / PLUS DataMining=Allowed in every photograph.
+- Photo pages now show a visible caption, "<Title>, <Place> · Photo: Kamil Salameh", next to each image, which ties the creator name to the image for image search.
+- `site.js` skips the scroll-reveal hiding for crawler/headless user agents (same content, nothing at opacity 0 when a search engine renders the page). Visitors keep the animations. VERSION bumped to 20261202a.

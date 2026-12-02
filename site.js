@@ -51,7 +51,11 @@
     const canObserve = "IntersectionObserver" in window;
     const belowFold = (el) => el.getBoundingClientRect().top > window.innerHeight * 0.92;
 
-    if (!reduceMotion && canObserve) {
+    // Search engine renderers get the page fully visible (same content, no
+    // hidden-until-scrolled state), so every photograph is seen when indexed.
+    const isCrawler = /bot|crawl|spider|slurp|google-inspectiontool|lighthouse|headless/i.test(navigator.userAgent);
+
+    if (!reduceMotion && canObserve && !isCrawler) {
         const revealables = Array.from(document.querySelectorAll("[data-reveal]")).filter(belowFold);
         revealables.forEach((el) => el.classList.add("reveal-pending"));
 

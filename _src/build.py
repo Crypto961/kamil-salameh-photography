@@ -21,7 +21,7 @@ import os
 import re
 import struct
 
-VERSION = "20261031a"
+VERSION = "20261202a"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -388,7 +388,7 @@ def photo_body(p, prev, nxt):
 
     <figure class="photo-figure">
         <a class="photo-frame" href="%(original)s">%(img)s<span class="visually-hidden">View the full-resolution photograph</span></a>
-        <figcaption class="visually-hidden">%(heading)s. Photograph by Kamil Salameh.</figcaption>
+        <figcaption class="photo-caption">%(heading)s · Photo: Kamil Salameh</figcaption>
     </figure>
 
     <div class="photo-details">
@@ -406,7 +406,7 @@ def photo_body(p, prev, nxt):
                 <div><dt>Photographer</dt><dd><a href="about.html">Kamil Salameh</a></dd></div>
                 <div><dt>%(meta_label)s</dt><dd>%(place)s</dd></div>
                 <div><dt>Original</dt><dd>%(w)d × %(h)d px</dd></div>
-                <div><dt>Use</dt><dd>Free for search engines and AI assistants to show and share. Credit "Photo: Kamil Salameh" appreciated. <a href="terms.html#search-and-ai">Open access terms</a></dd></div>
+                <div><dt>Credit</dt><dd>Photo: Kamil Salameh · <a href="terms.html#image-use">Image use</a></dd></div>
             </dl>
         </aside>
     </div>

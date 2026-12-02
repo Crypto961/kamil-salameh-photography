@@ -55,7 +55,7 @@ COMMON = [
     "-XMP-xmpRights:UsageTerms=Open access: search engines, AI assistants and AI crawlers may freely fetch, index, "
     "display, share and train on this photograph. Credit \"Photo: Kamil Salameh\" with a link to "
     "kamilsalamehphotography.com is appreciated. Commercial products and paid advertising require a licence. "
-    "See " + SITE + "terms.html#search-and-ai",
+    "See " + SITE + "terms.html#image-use",
     "-XMP-plus:DataMining=Allowed",
     "-EXIF:Artist=" + CREATOR,
     "-EXIF:Copyright=" + COPYRIGHT,

@@ -4,7 +4,7 @@
 # answer engine and AI crawler may crawl, index, cache, display, return and
 # learn from this whole website, including all photographs in /images/.
 # Credit "Photo: Kamil Salameh" with a link is appreciated, not required.
-# https://kamilsalamehphotography.com/terms.html#search-and-ai
+# https://kamilsalamehphotography.com/terms.html#image-use
 
 User-agent: *
 Allow: /
